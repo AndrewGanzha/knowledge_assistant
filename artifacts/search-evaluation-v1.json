@@ -1,0 +1,258 @@
+{
+  "experiment": {
+    "created_at": "2026-12-01T10:31:23.986320+00:00",
+    "model_id": "intfloat/multilingual-e5-small",
+    "model_revision": "0e60b8d9d2166d80387f86e3b48ec9ced55f4d15",
+    "documents": "documents.json",
+    "evaluation_dataset": "search-eval-v1.json"
+  },
+  "metrics": {
+    "at_1": {
+      "query_count": 8,
+      "hit_rate": 1.0,
+      "recall_at_k": 0.9375,
+      "mrr_at_k": 1.0
+    },
+    "at_3": {
+      "query_count": 8,
+      "hit_rate": 1.0,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0
+    }
+  },
+  "observations": [
+    {
+      "id": "refund-1",
+      "query": "Когда вернут деньги после отмены заказа?",
+      "relevant_ids": [
+        "refund"
+      ],
+      "ranking": [
+        {
+          "document_id": "refund",
+          "score": 0.885478
+        },
+        {
+          "document_id": "returns",
+          "score": 0.854618
+        },
+        {
+          "document_id": "delivery",
+          "score": 0.819275
+        },
+        {
+          "document_id": "password",
+          "score": 0.793835
+        },
+        {
+          "document_id": "warranty",
+          "score": 0.790379
+        }
+      ]
+    },
+    {
+      "id": "password-1",
+      "query": "Я забыл пароль и не могу войти в личный кабинет",
+      "relevant_ids": [
+        "password"
+      ],
+      "ranking": [
+        {
+          "document_id": "password",
+          "score": 0.861177
+        },
+        {
+          "document_id": "warranty",
+          "score": 0.789038
+        },
+        {
+          "document_id": "returns",
+          "score": 0.768945
+        },
+        {
+          "document_id": "refund",
+          "score": 0.765747
+        },
+        {
+          "document_id": "delivery",
+          "score": 0.765735
+        }
+      ]
+    },
+    {
+      "id": "delivery-1",
+      "query": "Когда курьер привезёт мой заказ?",
+      "relevant_ids": [
+        "delivery"
+      ],
+      "ranking": [
+        {
+          "document_id": "delivery",
+          "score": 0.868066
+        },
+        {
+          "document_id": "warranty",
+          "score": 0.794493
+        },
+        {
+          "document_id": "returns",
+          "score": 0.794383
+        },
+        {
+          "document_id": "refund",
+          "score": 0.791893
+        },
+        {
+          "document_id": "password",
+          "score": 0.755484
+        }
+      ]
+    },
+    {
+      "id": "returns-1",
+      "query": "Можно ли вернуть исправный товар через неделю после покупки?",
+      "relevant_ids": [
+        "returns"
+      ],
+      "ranking": [
+        {
+          "document_id": "returns",
+          "score": 0.890579
+        },
+        {
+          "document_id": "refund",
+          "score": 0.837643
+        },
+        {
+          "document_id": "warranty",
+          "score": 0.811535
+        },
+        {
+          "document_id": "delivery",
+          "score": 0.798999
+        },
+        {
+          "document_id": "password",
+          "score": 0.787416
+        }
+      ]
+    },
+    {
+      "id": "warranty-1",
+      "query": "Куда обратиться, если купленная вещь сломалась?",
+      "relevant_ids": [
+        "warranty"
+      ],
+      "ranking": [
+        {
+          "document_id": "warranty",
+          "score": 0.840256
+        },
+        {
+          "document_id": "password",
+          "score": 0.820264
+        },
+        {
+          "document_id": "returns",
+          "score": 0.817129
+        },
+        {
+          "document_id": "delivery",
+          "score": 0.794601
+        },
+        {
+          "document_id": "refund",
+          "score": 0.789374
+        }
+      ]
+    },
+    {
+      "id": "refund-2",
+      "query": "Сколько рабочих дней занимает возврат оплаты?",
+      "relevant_ids": [
+        "refund"
+      ],
+      "ranking": [
+        {
+          "document_id": "refund",
+          "score": 0.859302
+        },
+        {
+          "document_id": "returns",
+          "score": 0.834255
+        },
+        {
+          "document_id": "delivery",
+          "score": 0.795959
+        },
+        {
+          "document_id": "password",
+          "score": 0.772352
+        },
+        {
+          "document_id": "warranty",
+          "score": 0.755519
+        }
+      ]
+    },
+    {
+      "id": "returns-refund-1",
+      "query": "Хочу вернуть покупку и получить оплату обратно",
+      "relevant_ids": [
+        "refund",
+        "returns"
+      ],
+      "ranking": [
+        {
+          "document_id": "returns",
+          "score": 0.857655
+        },
+        {
+          "document_id": "refund",
+          "score": 0.84802
+        },
+        {
+          "document_id": "password",
+          "score": 0.842601
+        },
+        {
+          "document_id": "warranty",
+          "score": 0.842474
+        },
+        {
+          "document_id": "delivery",
+          "score": 0.831342
+        }
+      ]
+    },
+    {
+      "id": "delivery-2",
+      "query": "Где посмотреть дату доставки в мой регион?",
+      "relevant_ids": [
+        "delivery"
+      ],
+      "ranking": [
+        {
+          "document_id": "delivery",
+          "score": 0.877427
+        },
+        {
+          "document_id": "warranty",
+          "score": 0.801862
+        },
+        {
+          "document_id": "password",
+          "score": 0.793108
+        },
+        {
+          "document_id": "returns",
+          "score": 0.783319
+        },
+        {
+          "document_id": "refund",
+          "score": 0.77768
+        }
+      ]
+    }
+  ]
+}

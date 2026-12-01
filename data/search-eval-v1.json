@@ -1,0 +1,42 @@
+[
+  {
+    "id": "refund-1",
+    "query": "Когда вернут деньги после отмены заказа?",
+    "relevant_ids": ["refund"]
+  },
+  {
+    "id": "password-1",
+    "query": "Я забыл пароль и не могу войти в личный кабинет",
+    "relevant_ids": ["password"]
+  },
+  {
+    "id": "delivery-1",
+    "query": "Когда курьер привезёт мой заказ?",
+    "relevant_ids": ["delivery"]
+  },
+  {
+    "id": "returns-1",
+    "query": "Можно ли вернуть исправный товар через неделю после покупки?",
+    "relevant_ids": ["returns"]
+  },
+  {
+    "id": "warranty-1",
+    "query": "Куда обратиться, если купленная вещь сломалась?",
+    "relevant_ids": ["warranty"]
+  },
+  {
+    "id": "refund-2",
+    "query": "Сколько рабочих дней занимает возврат оплаты?",
+    "relevant_ids": ["refund"]
+  },
+  {
+    "id": "returns-refund-1",
+    "query": "Хочу вернуть покупку и получить оплату обратно",
+    "relevant_ids": ["returns", "refund"]
+  },
+  {
+    "id": "delivery-2",
+    "query": "Где посмотреть дату доставки в мой регион?",
+    "relevant_ids": ["delivery"]
+  }
+]
