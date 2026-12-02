@@ -1,6 +1,6 @@
 {
   "experiment": {
-    "created_at": "2026-12-01T10:31:23.986320+00:00",
+    "created_at": "2026-12-01T11:03:59.138208+00:00",
     "model_id": "intfloat/multilingual-e5-small",
     "model_revision": "0e60b8d9d2166d80387f86e3b48ec9ced55f4d15",
     "documents": "documents.json",

@@ -2,7 +2,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from app.embeddings.local import LocalEmbeddingProvider
+from app.embeddings.base import EmbeddingProvider
 
 
 @dataclass(frozen=True, slots=True)
@@ -21,7 +21,7 @@ class SearchResult:
 class InMemorySearch:
     def __init__(
         self,
-        provider: LocalEmbeddingProvider,
+        provider: EmbeddingProvider,
         documents: list[SearchDocument],
     ) -> None:
         if not documents:

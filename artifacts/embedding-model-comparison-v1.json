@@ -1,0 +1,528 @@
+{
+  "comparison": {
+    "created_at": "2026-12-01T11:19:55.284478+00:00",
+    "device": "cpu",
+    "documents": "documents.json",
+    "evaluation_dataset": "search-eval-v1.json",
+    "document_count": 5,
+    "query_count": 8
+  },
+  "results": [
+    {
+      "model": {
+        "name": "e5-small",
+        "model_id": "intfloat/multilingual-e5-small",
+        "revision": "0e60b8d9d2166d80387f86e3b48ec9ced55f4d15",
+        "dimension": 384,
+        "query_prefix": "query: ",
+        "document_prefix": "passage: ",
+        "normalize_embeddings": true,
+        "vector_space_id": "e5-small-0e60b8d9-query-passage-normalized-v1"
+      },
+      "timing": {
+        "load_seconds": 2.955087,
+        "index_seconds": 0.032787,
+        "average_query_ms": 7.752
+      },
+      "metrics": {
+        "at_1": {
+          "query_count": 8,
+          "hit_rate": 1.0,
+          "recall_at_k": 0.9375,
+          "mrr_at_k": 1.0
+        },
+        "at_3": {
+          "query_count": 8,
+          "hit_rate": 1.0,
+          "recall_at_k": 1.0,
+          "mrr_at_k": 1.0
+        }
+      },
+      "observations": [
+        {
+          "id": "refund-1",
+          "relevant_ids": [
+            "refund"
+          ],
+          "ranking": [
+            {
+              "document_id": "refund",
+              "score": 0.885478
+            },
+            {
+              "document_id": "returns",
+              "score": 0.854618
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.819275
+            },
+            {
+              "document_id": "password",
+              "score": 0.793835
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.790379
+            }
+          ]
+        },
+        {
+          "id": "password-1",
+          "relevant_ids": [
+            "password"
+          ],
+          "ranking": [
+            {
+              "document_id": "password",
+              "score": 0.861177
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.789038
+            },
+            {
+              "document_id": "returns",
+              "score": 0.768945
+            },
+            {
+              "document_id": "refund",
+              "score": 0.765747
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.765735
+            }
+          ]
+        },
+        {
+          "id": "delivery-1",
+          "relevant_ids": [
+            "delivery"
+          ],
+          "ranking": [
+            {
+              "document_id": "delivery",
+              "score": 0.868066
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.794493
+            },
+            {
+              "document_id": "returns",
+              "score": 0.794383
+            },
+            {
+              "document_id": "refund",
+              "score": 0.791893
+            },
+            {
+              "document_id": "password",
+              "score": 0.755484
+            }
+          ]
+        },
+        {
+          "id": "returns-1",
+          "relevant_ids": [
+            "returns"
+          ],
+          "ranking": [
+            {
+              "document_id": "returns",
+              "score": 0.890579
+            },
+            {
+              "document_id": "refund",
+              "score": 0.837643
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.811535
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.798999
+            },
+            {
+              "document_id": "password",
+              "score": 0.787416
+            }
+          ]
+        },
+        {
+          "id": "warranty-1",
+          "relevant_ids": [
+            "warranty"
+          ],
+          "ranking": [
+            {
+              "document_id": "warranty",
+              "score": 0.840256
+            },
+            {
+              "document_id": "password",
+              "score": 0.820264
+            },
+            {
+              "document_id": "returns",
+              "score": 0.817129
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.794601
+            },
+            {
+              "document_id": "refund",
+              "score": 0.789374
+            }
+          ]
+        },
+        {
+          "id": "refund-2",
+          "relevant_ids": [
+            "refund"
+          ],
+          "ranking": [
+            {
+              "document_id": "refund",
+              "score": 0.859302
+            },
+            {
+              "document_id": "returns",
+              "score": 0.834255
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.795959
+            },
+            {
+              "document_id": "password",
+              "score": 0.772352
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.755519
+            }
+          ]
+        },
+        {
+          "id": "returns-refund-1",
+          "relevant_ids": [
+            "refund",
+            "returns"
+          ],
+          "ranking": [
+            {
+              "document_id": "returns",
+              "score": 0.857655
+            },
+            {
+              "document_id": "refund",
+              "score": 0.84802
+            },
+            {
+              "document_id": "password",
+              "score": 0.842601
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.842474
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.831342
+            }
+          ]
+        },
+        {
+          "id": "delivery-2",
+          "relevant_ids": [
+            "delivery"
+          ],
+          "ranking": [
+            {
+              "document_id": "delivery",
+              "score": 0.877427
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.801862
+            },
+            {
+              "document_id": "password",
+              "score": 0.793108
+            },
+            {
+              "document_id": "returns",
+              "score": 0.783319
+            },
+            {
+              "document_id": "refund",
+              "score": 0.77768
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": {
+        "name": "rubert-tiny2",
+        "model_id": "cointegrated/rubert-tiny2",
+        "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+        "dimension": 312,
+        "query_prefix": "",
+        "document_prefix": "",
+        "normalize_embeddings": true,
+        "vector_space_id": "rubert-tiny2-e8ed3b0c-plain-normalized-v1"
+      },
+      "timing": {
+        "load_seconds": 10.400104,
+        "index_seconds": 0.012131,
+        "average_query_ms": 3.756
+      },
+      "metrics": {
+        "at_1": {
+          "query_count": 8,
+          "hit_rate": 1.0,
+          "recall_at_k": 0.9375,
+          "mrr_at_k": 1.0
+        },
+        "at_3": {
+          "query_count": 8,
+          "hit_rate": 1.0,
+          "recall_at_k": 1.0,
+          "mrr_at_k": 1.0
+        }
+      },
+      "observations": [
+        {
+          "id": "refund-1",
+          "relevant_ids": [
+            "refund"
+          ],
+          "ranking": [
+            {
+              "document_id": "refund",
+              "score": 0.781465
+            },
+            {
+              "document_id": "returns",
+              "score": 0.624828
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.593187
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.58465
+            },
+            {
+              "document_id": "password",
+              "score": 0.522736
+            }
+          ]
+        },
+        {
+          "id": "password-1",
+          "relevant_ids": [
+            "password"
+          ],
+          "ranking": [
+            {
+              "document_id": "password",
+              "score": 0.613366
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.4505
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.412366
+            },
+            {
+              "document_id": "returns",
+              "score": 0.380684
+            },
+            {
+              "document_id": "refund",
+              "score": 0.351846
+            }
+          ]
+        },
+        {
+          "id": "delivery-1",
+          "relevant_ids": [
+            "delivery"
+          ],
+          "ranking": [
+            {
+              "document_id": "delivery",
+              "score": 0.627984
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.554702
+            },
+            {
+              "document_id": "refund",
+              "score": 0.523476
+            },
+            {
+              "document_id": "returns",
+              "score": 0.500843
+            },
+            {
+              "document_id": "password",
+              "score": 0.473026
+            }
+          ]
+        },
+        {
+          "id": "returns-1",
+          "relevant_ids": [
+            "returns"
+          ],
+          "ranking": [
+            {
+              "document_id": "returns",
+              "score": 0.72484
+            },
+            {
+              "document_id": "refund",
+              "score": 0.688862
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.601191
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.544066
+            },
+            {
+              "document_id": "password",
+              "score": 0.487864
+            }
+          ]
+        },
+        {
+          "id": "warranty-1",
+          "relevant_ids": [
+            "warranty"
+          ],
+          "ranking": [
+            {
+              "document_id": "warranty",
+              "score": 0.56642
+            },
+            {
+              "document_id": "returns",
+              "score": 0.556321
+            },
+            {
+              "document_id": "refund",
+              "score": 0.518229
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.467905
+            },
+            {
+              "document_id": "password",
+              "score": 0.437637
+            }
+          ]
+        },
+        {
+          "id": "refund-2",
+          "relevant_ids": [
+            "refund"
+          ],
+          "ranking": [
+            {
+              "document_id": "refund",
+              "score": 0.727794
+            },
+            {
+              "document_id": "returns",
+              "score": 0.5574
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.53664
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.468504
+            },
+            {
+              "document_id": "password",
+              "score": 0.434617
+            }
+          ]
+        },
+        {
+          "id": "returns-refund-1",
+          "relevant_ids": [
+            "refund",
+            "returns"
+          ],
+          "ranking": [
+            {
+              "document_id": "refund",
+              "score": 0.609184
+            },
+            {
+              "document_id": "returns",
+              "score": 0.577083
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.536882
+            },
+            {
+              "document_id": "password",
+              "score": 0.521595
+            },
+            {
+              "document_id": "delivery",
+              "score": 0.504767
+            }
+          ]
+        },
+        {
+          "id": "delivery-2",
+          "relevant_ids": [
+            "delivery"
+          ],
+          "ranking": [
+            {
+              "document_id": "delivery",
+              "score": 0.660803
+            },
+            {
+              "document_id": "warranty",
+              "score": 0.475969
+            },
+            {
+              "document_id": "returns",
+              "score": 0.470792
+            },
+            {
+              "document_id": "password",
+              "score": 0.46625
+            },
+            {
+              "document_id": "refund",
+              "score": 0.446431
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
