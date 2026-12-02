@@ -12,8 +12,6 @@ class EmbeddingModelConfig:
     normalize_embeddings: bool
     vector_space_id: str
 
-SELECTED_EMBEDDING_MODEL = RUBERT_TINY2
-
 E5_SMALL = EmbeddingModelConfig(
     name="e5-small",
     model_id="intfloat/multilingual-e5-small",
@@ -35,3 +33,5 @@ RUBERT_TINY2 = EmbeddingModelConfig(
     normalize_embeddings=True,
     vector_space_id="rubert-tiny2-e8ed3b0c-plain-normalized-v1",
 )
+
+SELECTED_EMBEDDING_MODEL = RUBERT_TINY2
