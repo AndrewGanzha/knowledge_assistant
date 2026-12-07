@@ -10,12 +10,18 @@ class SourceDocument:
 
 
 @dataclass(frozen=True, slots=True)
+class TextSection:
+    position: int
+    heading: str | None
+    text: str
+
+
+@dataclass(frozen=True, slots=True)
 class ExtractedDocument:
     document_id: str
     title: str
     source_path: Path
     text: str
-
 
 @dataclass(frozen=True, slots=True)
 class DocumentChunk:
@@ -23,7 +29,8 @@ class DocumentChunk:
     document_id: str
     position: int
     text: str
-
+    section_heading: str | None = None
+    strategy_version: str = "paragraph-v1"
 
 @dataclass(frozen=True, slots=True)
 class EmbeddedChunk:
@@ -36,3 +43,12 @@ class EmbeddedChunk:
 class PreparedDocument:
     source: SourceDocument
     chunks: tuple[EmbeddedChunk, ...]
+
+
+@dataclass(frozen=True, slots=True)
+class ExtractedDocument:
+    document_id: str
+    title: str
+    source_path: Path
+    text: str
+    sections: tuple[TextSection, ...] = ()
