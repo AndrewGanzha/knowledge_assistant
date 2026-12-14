@@ -1,6 +1,7 @@
 from dataclasses import dataclass
+from enum import StrEnum
 
-from sqlalchemy import or_, select
+from sqlalchemy import or_, select, text
 from sqlalchemy.dialects.postgresql import array
 from sqlalchemy.orm import Session, sessionmaker
 
@@ -13,6 +14,11 @@ from app.database.models import (
 from app.embeddings.base import EmbeddingProvider
 from app.knowledge.models import AccessContext
 
+
+class VectorSearchMode(StrEnum):
+    AUTO = "auto"
+    EXACT = "exact"
+    HNSW = "hnsw"
 
 @dataclass(frozen=True, slots=True)
 class ChunkSearchResult:
@@ -37,6 +43,7 @@ class PostgresVectorSearch:
         self,
         query: str,
         context: AccessContext,
+        mode: VectorSearchMode = VectorSearchMode.AUTO,
         *,
         limit: int = 3,
     ) -> tuple[ChunkSearchResult, ...]:
@@ -77,7 +84,11 @@ class PostgresVectorSearch:
             .limit(limit)
         )
 
-        with self._session_factory() as session:
+        with self._session_factory.begin() as session:
+            if mode is VectorSearchMode.EXACT:
+                session.execute(text("SET LOCAL enable_indexscan = off"))
+            elif mode is VectorSearchMode.HNSW:
+                session.execute(text("SET LOCAL enable_seqscan = off"))
             rows = session.execute(statement).all()
 
         return tuple(

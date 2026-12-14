@@ -1,0 +1,79 @@
+{
+  "query_count": 4,
+  "limit": 5,
+  "average_overlap_at_5": 1.0,
+  "observations": [
+    {
+      "query": "Сколько времени занимает возврат денег?",
+      "exact_chunk_ids": [
+        "support-policy:structure-word-window-v1:chunk-0004",
+        "support-policy:structure-word-window-v1:chunk-0005",
+        "support-policy:structure-word-window-v1:chunk-0007",
+        "delivery-faq:structure-word-window-v1:chunk-0001",
+        "support-policy:structure-word-window-v1:chunk-0008"
+      ],
+      "hnsw_chunk_ids": [
+        "support-policy:structure-word-window-v1:chunk-0004",
+        "support-policy:structure-word-window-v1:chunk-0005",
+        "support-policy:structure-word-window-v1:chunk-0007",
+        "delivery-faq:structure-word-window-v1:chunk-0001",
+        "support-policy:structure-word-window-v1:chunk-0008"
+      ],
+      "overlap_at_5": 1.0
+    },
+    {
+      "query": "Как узнать дату доставки заказа?",
+      "exact_chunk_ids": [
+        "delivery-faq:structure-word-window-v1:chunk-0001",
+        "support-policy:structure-word-window-v1:chunk-0007",
+        "support-policy:structure-word-window-v1:chunk-0006",
+        "delivery-faq:structure-word-window-v1:chunk-0002",
+        "support-policy:structure-word-window-v1:chunk-0001"
+      ],
+      "hnsw_chunk_ids": [
+        "delivery-faq:structure-word-window-v1:chunk-0001",
+        "support-policy:structure-word-window-v1:chunk-0007",
+        "support-policy:structure-word-window-v1:chunk-0006",
+        "delivery-faq:structure-word-window-v1:chunk-0002",
+        "support-policy:structure-word-window-v1:chunk-0001"
+      ],
+      "overlap_at_5": 1.0
+    },
+    {
+      "query": "Можно ли вернуть товар надлежащего качества?",
+      "exact_chunk_ids": [
+        "support-policy:structure-word-window-v1:chunk-0003",
+        "support-policy:structure-word-window-v1:chunk-0002",
+        "support-policy:structure-word-window-v1:chunk-0008",
+        "support-policy:structure-word-window-v1:chunk-0009",
+        "support-policy:structure-word-window-v1:chunk-0004"
+      ],
+      "hnsw_chunk_ids": [
+        "support-policy:structure-word-window-v1:chunk-0003",
+        "support-policy:structure-word-window-v1:chunk-0002",
+        "support-policy:structure-word-window-v1:chunk-0008",
+        "support-policy:structure-word-window-v1:chunk-0009",
+        "support-policy:structure-word-window-v1:chunk-0004"
+      ],
+      "overlap_at_5": 1.0
+    },
+    {
+      "query": "Что делать, если товар сломался во время гарантии?",
+      "exact_chunk_ids": [
+        "support-policy:structure-word-window-v1:chunk-0008",
+        "support-policy:structure-word-window-v1:chunk-0009",
+        "support-policy:structure-word-window-v1:chunk-0004",
+        "support-policy:structure-word-window-v1:chunk-0003",
+        "support-policy:structure-word-window-v1:chunk-0001"
+      ],
+      "hnsw_chunk_ids": [
+        "support-policy:structure-word-window-v1:chunk-0008",
+        "support-policy:structure-word-window-v1:chunk-0009",
+        "support-policy:structure-word-window-v1:chunk-0004",
+        "support-policy:structure-word-window-v1:chunk-0003",
+        "support-policy:structure-word-window-v1:chunk-0001"
+      ],
+      "overlap_at_5": 1.0
+    }
+  ]
+}
