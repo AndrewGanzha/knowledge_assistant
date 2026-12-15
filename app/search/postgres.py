@@ -1,3 +1,4 @@
+from app.search.access import build_access_condition
 from dataclasses import dataclass
 from enum import StrEnum
 
@@ -57,12 +58,7 @@ class PostgresVectorSearch:
         score = (1 - distance).label("score")
 
         allowed_groups = KnowledgeDocumentRow.metadata_json["allowed_groups"]
-        access_condition = allowed_groups == []
-        if context.groups:
-            access_condition = or_(
-                access_condition,
-                allowed_groups.has_any(array(sorted(context.groups))),
-            )
+        access_condition = build_access_condition(context)
 
         statement = (
             select(
