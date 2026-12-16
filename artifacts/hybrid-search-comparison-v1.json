@@ -1,0 +1,188 @@
+{
+  "experiment": {
+    "created_at": "2026-12-15T13:10:57.686402+00:00",
+    "model_id": "cointegrated/rubert-tiny2",
+    "model_revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+    "evaluation_dataset": "hybrid-search-eval-v1.json"
+  },
+  "metrics": {
+    "vector": {
+      "at_1": {
+        "query_count": 6,
+        "hit_rate": 0.8333333333333334,
+        "recall_at_k": 0.4166666666666667,
+        "mrr_at_k": 0.8333333333333334
+      },
+      "at_3": {
+        "query_count": 6,
+        "hit_rate": 1.0,
+        "recall_at_k": 0.8333333333333334,
+        "mrr_at_k": 0.8888888888888888
+      }
+    },
+    "full_text": {
+      "at_1": {
+        "query_count": 6,
+        "hit_rate": 0.5,
+        "recall_at_k": 0.25,
+        "mrr_at_k": 0.5
+      },
+      "at_3": {
+        "query_count": 6,
+        "hit_rate": 0.5,
+        "recall_at_k": 0.4166666666666667,
+        "mrr_at_k": 0.5
+      }
+    },
+    "hybrid": {
+      "at_1": {
+        "query_count": 6,
+        "hit_rate": 1.0,
+        "recall_at_k": 0.5,
+        "mrr_at_k": 1.0
+      },
+      "at_3": {
+        "query_count": 6,
+        "hit_rate": 1.0,
+        "recall_at_k": 1.0,
+        "mrr_at_k": 1.0
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "refund-semantic",
+      "query": "Сколько ждать возврата оплаты?",
+      "relevant_ids": [
+        "support-policy:structure-word-window-v1:chunk-0004",
+        "support-policy:structure-word-window-v1:chunk-0005"
+      ],
+      "results": {
+        "vector": [
+          "support-policy:structure-word-window-v1:chunk-0004",
+          "support-policy:structure-word-window-v1:chunk-0005",
+          "support-policy:structure-word-window-v1:chunk-0007"
+        ],
+        "full_text": [],
+        "hybrid": [
+          "support-policy:structure-word-window-v1:chunk-0004",
+          "support-policy:structure-word-window-v1:chunk-0005",
+          "support-policy:structure-word-window-v1:chunk-0007"
+        ]
+      }
+    },
+    {
+      "id": "delivery-date",
+      "query": "Как узнать дату доставки заказа?",
+      "relevant_ids": [
+        "delivery-faq:structure-word-window-v1:chunk-0001",
+        "support-policy:structure-word-window-v1:chunk-0006"
+      ],
+      "results": {
+        "vector": [
+          "delivery-faq:structure-word-window-v1:chunk-0001",
+          "support-policy:structure-word-window-v1:chunk-0007",
+          "support-policy:structure-word-window-v1:chunk-0006"
+        ],
+        "full_text": [],
+        "hybrid": [
+          "delivery-faq:structure-word-window-v1:chunk-0001",
+          "support-policy:structure-word-window-v1:chunk-0007",
+          "support-policy:structure-word-window-v1:chunk-0006"
+        ]
+      }
+    },
+    {
+      "id": "returns-policy",
+      "query": "Можно ли вернуть товар надлежащего качества?",
+      "relevant_ids": [
+        "support-policy:structure-word-window-v1:chunk-0002",
+        "support-policy:structure-word-window-v1:chunk-0003"
+      ],
+      "results": {
+        "vector": [
+          "support-policy:structure-word-window-v1:chunk-0003",
+          "support-policy:structure-word-window-v1:chunk-0002",
+          "support-policy:structure-word-window-v1:chunk-0008"
+        ],
+        "full_text": [
+          "support-policy:structure-word-window-v1:chunk-0002"
+        ],
+        "hybrid": [
+          "support-policy:structure-word-window-v1:chunk-0002",
+          "support-policy:structure-word-window-v1:chunk-0003",
+          "support-policy:structure-word-window-v1:chunk-0008"
+        ]
+      }
+    },
+    {
+      "id": "warranty-semantic",
+      "query": "Что делать, если товар сломался во время гарантии?",
+      "relevant_ids": [
+        "support-policy:structure-word-window-v1:chunk-0008",
+        "support-policy:structure-word-window-v1:chunk-0009"
+      ],
+      "results": {
+        "vector": [
+          "support-policy:structure-word-window-v1:chunk-0008",
+          "support-policy:structure-word-window-v1:chunk-0009",
+          "support-policy:structure-word-window-v1:chunk-0004"
+        ],
+        "full_text": [],
+        "hybrid": [
+          "support-policy:structure-word-window-v1:chunk-0008",
+          "support-policy:structure-word-window-v1:chunk-0009",
+          "support-policy:structure-word-window-v1:chunk-0004"
+        ]
+      }
+    },
+    {
+      "id": "payment-identifier",
+      "query": "идентификатор платежа",
+      "relevant_ids": [
+        "support-policy:structure-word-window-v1:chunk-0004",
+        "support-policy:structure-word-window-v1:chunk-0005"
+      ],
+      "results": {
+        "vector": [
+          "delivery-faq:structure-word-window-v1:chunk-0002",
+          "support-policy:structure-word-window-v1:chunk-0007",
+          "support-policy:structure-word-window-v1:chunk-0004"
+        ],
+        "full_text": [
+          "support-policy:structure-word-window-v1:chunk-0004",
+          "support-policy:structure-word-window-v1:chunk-0005"
+        ],
+        "hybrid": [
+          "support-policy:structure-word-window-v1:chunk-0004",
+          "support-policy:structure-word-window-v1:chunk-0005",
+          "delivery-faq:structure-word-window-v1:chunk-0002"
+        ]
+      }
+    },
+    {
+      "id": "tracking-number",
+      "query": "номер отслеживания",
+      "relevant_ids": [
+        "delivery-faq:structure-word-window-v1:chunk-0001",
+        "support-policy:structure-word-window-v1:chunk-0006"
+      ],
+      "results": {
+        "vector": [
+          "delivery-faq:structure-word-window-v1:chunk-0001",
+          "delivery-faq:structure-word-window-v1:chunk-0002",
+          "support-policy:structure-word-window-v1:chunk-0007"
+        ],
+        "full_text": [
+          "delivery-faq:structure-word-window-v1:chunk-0001",
+          "support-policy:structure-word-window-v1:chunk-0006"
+        ],
+        "hybrid": [
+          "delivery-faq:structure-word-window-v1:chunk-0001",
+          "support-policy:structure-word-window-v1:chunk-0006",
+          "delivery-faq:structure-word-window-v1:chunk-0002"
+        ]
+      }
+    }
+  ]
+}

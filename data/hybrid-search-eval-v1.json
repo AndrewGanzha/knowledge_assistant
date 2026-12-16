@@ -1,0 +1,50 @@
+[
+  {
+    "id": "refund-semantic",
+    "query": "Сколько ждать возврата оплаты?",
+    "relevant_ids": [
+      "support-policy:structure-word-window-v1:chunk-0004",
+      "support-policy:structure-word-window-v1:chunk-0005"
+    ]
+  },
+  {
+    "id": "delivery-date",
+    "query": "Как узнать дату доставки заказа?",
+    "relevant_ids": [
+      "delivery-faq:structure-word-window-v1:chunk-0001",
+      "support-policy:structure-word-window-v1:chunk-0006"
+    ]
+  },
+  {
+    "id": "returns-policy",
+    "query": "Можно ли вернуть товар надлежащего качества?",
+    "relevant_ids": [
+      "support-policy:structure-word-window-v1:chunk-0002",
+      "support-policy:structure-word-window-v1:chunk-0003"
+    ]
+  },
+  {
+    "id": "warranty-semantic",
+    "query": "Что делать, если товар сломался во время гарантии?",
+    "relevant_ids": [
+      "support-policy:structure-word-window-v1:chunk-0008",
+      "support-policy:structure-word-window-v1:chunk-0009"
+    ]
+  },
+  {
+    "id": "payment-identifier",
+    "query": "идентификатор платежа",
+    "relevant_ids": [
+      "support-policy:structure-word-window-v1:chunk-0004",
+      "support-policy:structure-word-window-v1:chunk-0005"
+    ]
+  },
+  {
+    "id": "tracking-number",
+    "query": "номер отслеживания",
+    "relevant_ids": [
+      "delivery-faq:structure-word-window-v1:chunk-0001",
+      "support-policy:structure-word-window-v1:chunk-0006"
+    ]
+  }
+]
