@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-
+from enum import StrEnum
 
 @dataclass(frozen=True, slots=True)
 class ContextSource:
@@ -24,3 +24,19 @@ class PreparedContext:
     @property
     def has_sources(self) -> bool:
         return bool(self.sources)
+
+
+class AnswerStatus(StrEnum):
+    ANSWERED = "answered"
+    NO_ANSWER = "no_answer"
+    UNVERIFIED = "unverified"
+
+
+@dataclass(frozen=True, slots=True)
+class RAGAnswer:
+    status: AnswerStatus
+    answer: str
+    sources: tuple[ContextSource, ...]
+    model: str | None
+    input_tokens: int | None
+    output_tokens: int | None
