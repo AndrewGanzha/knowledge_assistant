@@ -1,0 +1,290 @@
+{
+  "case_count": 15,
+  "passed_count": 13,
+  "pass_rate": 0.8666666666666667,
+  "observations": [
+    {
+      "id": "refund-typo",
+      "query": "когда вернут денги после атмены заказа?",
+      "search_query": "Когда возвращают деньги после отмены заказа?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "support-policy"
+      ],
+      "answer": "После отмены оплаченного заказа магазин оформит возврат в течение десяти рабочих дней. Деньги вернут тем же способом, которым вы оплатили заказ; фактическое зачисление зависит от банка. [S1]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 150,
+      "rewrite_output_tokens": 60,
+      "answer_input_tokens": 450,
+      "answer_output_tokens": 107
+    },
+    {
+      "id": "refund-bank-delay",
+      "query": "Магазин уже оформил возврат, почему деньги ещё не пришли на карту?",
+      "search_query": "Магазин уже оформил возврат. Почему деньги ещё не поступили на карту?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "returns-faq",
+        "support-policy"
+      ],
+      "answer": "Магазин оформляет возврат в течение десяти рабочих дней после подтверждения возврата товара. Деньги отправляют тем же способом, которым вы оплачивали заказ, а срок их фактического зачисления зависит от банка — поэтому после оформления они могут прийти не сразу. [S1][S2]\n\nЕсли десять рабочих дней уже прошли, обратитесь в поддержку: сотрудники проверят статус операции и запросят идентификатор платежа. Для проверки достаточно номера заказа — сообщать полный номер карты не нужно. [S2][S4]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 157,
+      "rewrite_output_tokens": 104,
+      "answer_input_tokens": 488,
+      "answer_output_tokens": 121
+    },
+    {
+      "id": "refund-payment-method",
+      "query": "Куда перечислят оплату после возврата товара?",
+      "search_query": "Куда будет перечислена оплата после возврата товара?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "returns-faq"
+      ],
+      "answer": "После подтверждения возврата деньги перечислят тем же способом, которым был оплачен заказ. Магазин оформляет возврат в течение десяти рабочих дней, а срок фактического зачисления зависит от банка. [S1]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": false,
+      "passed": false,
+      "rewrite_input_tokens": 150,
+      "rewrite_output_tokens": 155,
+      "answer_input_tokens": 448,
+      "answer_output_tokens": 54
+    },
+    {
+      "id": "returns-clear",
+      "query": "Можно ли вернуть товар надлежащего качества?",
+      "search_query": "Можно ли вернуть товар надлежащего качества?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "support-policy"
+      ],
+      "answer": "Да. Товар надлежащего качества можно вернуть в течение 14 дней после получения, если сохранены товарный вид, комплектность и документы о покупке. Перед отправкой нужно создать обращение в личном кабинете, получить номер возврата и указать его на упаковке. Товары с индивидуальными характеристиками могут не подлежать возврату — проверьте ограничения в карточке заказа. [S1][S2]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 147,
+      "rewrite_output_tokens": 30,
+      "answer_input_tokens": 525,
+      "answer_output_tokens": 94
+    },
+    {
+      "id": "returns-number",
+      "query": "Что написать на упаковке перед отправкой возврата?",
+      "search_query": "Что указать на упаковке перед отправкой возврата?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "support-policy"
+      ],
+      "answer": "Укажите на упаковке номер возврата, который вы получили после создания обращения в личном кабинете. [S2]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 149,
+      "rewrite_output_tokens": 70,
+      "answer_input_tokens": 447,
+      "answer_output_tokens": 29
+    },
+    {
+      "id": "returns-custom-item",
+      "query": "Точно ли можно вернуть товар, изготовленный специально для меня?",
+      "search_query": "Точно ли можно вернуть товар, изготовленный специально для меня?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "support-policy"
+      ],
+      "answer": "Не обязательно: товары с индивидуальными характеристиками могут не подлежать возврату. Проверьте ограничения в карточке заказа — без этого нельзя точно сказать, можно ли вернуть именно ваш товар. [S1]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 151,
+      "rewrite_output_tokens": 58,
+      "answer_input_tokens": 435,
+      "answer_output_tokens": 48
+    },
+    {
+      "id": "account-email-slang",
+      "query": "как поменять мыло в лк?",
+      "search_query": "Как изменить адрес электронной почты в личном кабинете?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "account-faq"
+      ],
+      "answer": "Откройте настройки личного кабинета и подтвердите новый адрес по ссылке из письма. Если доступа к прежней почте нет, обратитесь в поддержку: сотрудник передаст обращение специалисту по учётным записям. [S1]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": false,
+      "passed": false,
+      "rewrite_input_tokens": 147,
+      "rewrite_output_tokens": 64,
+      "answer_input_tokens": 415,
+      "answer_output_tokens": 60
+    },
+    {
+      "id": "account-password-typo",
+      "query": "забыл пороль и не могу зайти, что делать?",
+      "search_query": "Забыл пароль и не могу войти. Что делать?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "account-faq"
+      ],
+      "answer": "Нажмите «Забыли пароль?» и запросите ссылку для восстановления на электронную почту, указанную в личном кабинете. [S1] Если доступа к этой почте нет, обратитесь в поддержку — специалист передаст обращение по учётной записи. [S4] Не сообщайте сотрудникам поддержки свой действующий или новый пароль. [S1]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 152,
+      "rewrite_output_tokens": 159,
+      "answer_input_tokens": 438,
+      "answer_output_tokens": 83
+    },
+    {
+      "id": "delivery-date",
+      "query": "Где посмотреть, когда приедет мой заказ?",
+      "search_query": "Где посмотреть, когда будет доставлен мой заказ?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "delivery-faq",
+        "support-policy"
+      ],
+      "answer": "Предварительную дату доставки посмотрите при оформлении заказа: она зависит от региона, выбранной службы и наличия товара на складе. После отправки заказа используйте номер отслеживания, который вам сообщат. [S2][S3]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 149,
+      "rewrite_output_tokens": 79,
+      "answer_input_tokens": 445,
+      "answer_output_tokens": 55
+    },
+    {
+      "id": "delivery-tracking",
+      "query": "где трек после отправки?",
+      "search_query": "Где найти номер отслеживания после отправки?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "delivery-faq",
+        "support-policy"
+      ],
+      "answer": "После отправки посылки клиент получает номер отслеживания [S1][S4]. Где именно его найти, в источниках не указано.",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 146,
+      "rewrite_output_tokens": 118,
+      "answer_input_tokens": 417,
+      "answer_output_tokens": 35
+    },
+    {
+      "id": "delivery-address",
+      "query": "Не отменяйте заказ AB-2048, мне нужно только поменять адрес доставки",
+      "search_query": "Не отменяйте заказ AB-2048, необходимо только изменить адрес доставки",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "delivery-faq",
+        "support-policy"
+      ],
+      "answer": "Для заказа AB-2048 откройте заказ в личном кабинете и проверьте, доступна ли кнопка изменения адреса. Адрес можно изменить до передачи заказа перевозчику. [S1] Если заказ уже отправлен, изменение адреса зависит от способа доставки и выполняется через предусмотренную процедуру. [S2]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 155,
+      "rewrite_output_tokens": 111,
+      "answer_input_tokens": 415,
+      "answer_output_tokens": 174
+    },
+    {
+      "id": "warranty-broken",
+      "query": "Что приложить к обращению, если товар сломался по гарантии?",
+      "search_query": "Что приложить к обращению, если товар вышел из строя в течение гарантийного срока?",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "actual_document_ids": [
+        "support-policy"
+      ],
+      "answer": "К обращению приложите фотографию товара, описание неисправности и номер заказа. [S1]",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 154,
+      "rewrite_output_tokens": 138,
+      "answer_input_tokens": 508,
+      "answer_output_tokens": 25
+    },
+    {
+      "id": "mortgage-no-answer",
+      "query": "Какие условия ипотеки предлагает ваш магазин?",
+      "search_query": "Какие условия ипотечного кредитования предлагает интернет-магазин?",
+      "expected_status": "no_answer",
+      "actual_status": "no_answer",
+      "actual_document_ids": [],
+      "answer": "В найденных документах нет достаточной информации для ответа.",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 147,
+      "rewrite_output_tokens": 213,
+      "answer_input_tokens": 473,
+      "answer_output_tokens": 16
+    },
+    {
+      "id": "loyalty-no-answer",
+      "query": "Сколько бонусов начислят за покупку?",
+      "search_query": "Сколько бонусов начислят за покупку?",
+      "expected_status": "no_answer",
+      "actual_status": "no_answer",
+      "actual_document_ids": [],
+      "answer": "В найденных документах нет достаточной информации для ответа.",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 149,
+      "rewrite_output_tokens": 36,
+      "answer_input_tokens": 446,
+      "answer_output_tokens": 16
+    },
+    {
+      "id": "working-hours-no-answer",
+      "query": "До скольких сегодня работает магазин на Лесной улице?",
+      "search_query": "До какого времени сегодня работает магазин на Лесной улице?",
+      "expected_status": "no_answer",
+      "actual_status": "no_answer",
+      "actual_document_ids": [],
+      "answer": "В найденных документах нет достаточной информации для ответа.",
+      "status_ok": true,
+      "sources_ok": true,
+      "terms_ok": true,
+      "passed": true,
+      "rewrite_input_tokens": 151,
+      "rewrite_output_tokens": 67,
+      "answer_input_tokens": 466,
+      "answer_output_tokens": 32
+    }
+  ]
+}

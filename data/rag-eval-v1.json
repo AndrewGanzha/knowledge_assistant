@@ -1,0 +1,107 @@
+[
+  {
+    "id": "refund-typo",
+    "query": "когда вернут денги после атмены заказа?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "returns-faq"],
+    "required_term_groups": [["10", "десят"], ["рабоч"]]
+  },
+  {
+    "id": "refund-bank-delay",
+    "query": "Магазин уже оформил возврат, почему деньги ещё не пришли на карту?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "returns-faq"],
+    "required_term_groups": [["банк"], ["зачисл", "поступ"]]
+  },
+  {
+    "id": "refund-payment-method",
+    "query": "Куда перечислят оплату после возврата товара?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "returns-faq"],
+    "required_term_groups": [["тем же способом", "способ"], ["оплат"]]
+  },
+  {
+    "id": "returns-clear",
+    "query": "Можно ли вернуть товар надлежащего качества?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "returns-faq"],
+    "required_term_groups": [["14", "четырнадцат"], ["товарн", "комплект", "документ"]]
+  },
+  {
+    "id": "returns-number",
+    "query": "Что написать на упаковке перед отправкой возврата?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "returns-faq"],
+    "required_term_groups": [["номер возврат"], ["упаков"]]
+  },
+  {
+    "id": "returns-custom-item",
+    "query": "Точно ли можно вернуть товар, изготовленный специально для меня?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "returns-faq"],
+    "required_term_groups": [["индивидуаль"], ["ограничен", "не подлеж"]]
+  },
+  {
+    "id": "account-email-slang",
+    "query": "как поменять мыло в лк?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["account-faq"],
+    "required_term_groups": [["электронн"], ["письм", "ссылк"]]
+  },
+  {
+    "id": "account-password-typo",
+    "query": "забыл пороль и не могу зайти, что делать?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["account-faq"],
+    "required_term_groups": [["ссылк"], ["электронн"]]
+  },
+  {
+    "id": "delivery-date",
+    "query": "Где посмотреть, когда приедет мой заказ?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "delivery-faq"],
+    "required_term_groups": [["дат"], ["оформлен", "регион"]]
+  },
+  {
+    "id": "delivery-tracking",
+    "query": "где трек после отправки?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "delivery-faq"],
+    "required_term_groups": [["номер"], ["отслеж"]]
+  },
+  {
+    "id": "delivery-address",
+    "query": "Не отменяйте заказ AB-2048, мне нужно только поменять адрес доставки",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy", "delivery-faq"],
+    "required_term_groups": [["адрес"], ["перевозчик", "отправ"]]
+  },
+  {
+    "id": "warranty-broken",
+    "query": "Что приложить к обращению, если товар сломался по гарантии?",
+    "expected_status": "answered",
+    "relevant_document_ids": ["support-policy"],
+    "required_term_groups": [["фотограф"], ["описан"], ["номер заказ"]]
+  },
+  {
+    "id": "mortgage-no-answer",
+    "query": "Какие условия ипотеки предлагает ваш магазин?",
+    "expected_status": "no_answer",
+    "relevant_document_ids": [],
+    "required_term_groups": []
+  },
+  {
+    "id": "loyalty-no-answer",
+    "query": "Сколько бонусов начислят за покупку?",
+    "expected_status": "no_answer",
+    "relevant_document_ids": [],
+    "required_term_groups": []
+  },
+  {
+    "id": "working-hours-no-answer",
+    "query": "До скольких сегодня работает магазин на Лесной улице?",
+    "expected_status": "no_answer",
+    "relevant_document_ids": [],
+    "required_term_groups": []
+  }
+]
