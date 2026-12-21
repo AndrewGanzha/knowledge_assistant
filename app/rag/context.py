@@ -32,12 +32,26 @@ class ContextBuilder:
         self._max_context_words = max_context_words
         self._duplicate_threshold = duplicate_threshold
 
-    def build(self, query: str, context: AccessContext) -> PreparedContext:
+    def build(
+        self,
+        query: str,
+        context: AccessContext,
+        *,
+        search_query: str | None = None,
+    ) -> PreparedContext:
         clean_query = query.strip()
         if not clean_query:
             raise ValueError("Вопрос не должен быть пустым")
 
-        candidates = self._search.search(clean_query, context, limit=self._candidate_limit)
+        clean_search_query = clean_query if search_query is None else search_query.strip()
+        if not clean_search_query:
+            raise ValueError("Поисковый запрос не должен быть пустым")
+
+        candidates = self._search.search(clean_search_query, context, limit=self._candidate_limit)
+
+        selected: list[ContextSource] = []
+        blocks: list[str] = []
+        used_words = 0
         selected: list[ContextSource] = []
         blocks: list[str] = []
         used_words = 0
@@ -60,6 +74,7 @@ class ContextBuilder:
 
         return PreparedContext(
             query=clean_query,
+            search_query=clean_search_query,
             sources=tuple(selected),
             text="\n\n".join(blocks),
             candidate_count=len(candidates),

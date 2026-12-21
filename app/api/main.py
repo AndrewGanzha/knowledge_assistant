@@ -17,6 +17,7 @@ from app.search.access import build_access_condition
 from app.search.full_text import PostgresFullTextSearch
 from app.search.hybrid import HybridSearch
 from app.search.postgres import PostgresVectorSearch
+from app.rag.rewriter import ProxyAPIQueryRewriter
 
 
 app = FastAPI(title="Knowledge Assistant")
@@ -38,7 +39,11 @@ class SourceLink(BaseModel):
 
 class AskResponse(BaseModel):
     status: str
+    search_query: str
     answer: str
+    rewrite_model: str | None
+    rewrite_input_tokens: int | None
+    rewrite_output_tokens: int | None
     model: str | None
     input_tokens: int | None
     output_tokens: int | None
@@ -57,7 +62,11 @@ class SourceDetails(BaseModel):
 def get_service() -> RAGService:
     provider = LocalEmbeddingProvider()
     search = HybridSearch(PostgresVectorSearch(provider), PostgresFullTextSearch())
-    return RAGService(ContextBuilder(search), ProxyAPIGenerator.from_env())
+    return RAGService(
+        ContextBuilder(search),
+        ProxyAPIQueryRewriter.from_env(),
+        ProxyAPIGenerator.from_env(),
+    )
 
 
 @app.post("/ask", response_model=AskResponse)
@@ -82,7 +91,11 @@ def ask(request: AskRequest) -> AskResponse:
     ]
     return AskResponse(
         status=result.status.value,
+        search_query=result.search_query,
         answer=result.answer,
+        rewrite_model=result.rewrite_model,
+        rewrite_input_tokens=result.rewrite_input_tokens,
+        rewrite_output_tokens=result.rewrite_output_tokens,
         model=result.model,
         input_tokens=result.input_tokens,
         output_tokens=result.output_tokens,
